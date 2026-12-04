@@ -1,0 +1,1 @@
+Fixed: the vending machine now accepts exact change. Regression: it returns the change in coins from a country that no longer exists.
