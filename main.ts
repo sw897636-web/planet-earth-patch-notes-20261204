@@ -26,6 +26,16 @@ const candidates: Candidate[] = [
     note: "True changelog voice (Fixed + Regression); the surprise is specific and unborrowed; a real everyday annoyance recast as a software change; straight face throughout; the turn lands on the last words. Iteration 2: 'returns the change' reads cleaner than 'returns it' with no loss of punch.",
   },
   {
+    // Hark's review pick (A), verbatim. Two specific surprises in one
+    // line: Monday "spawned every seven days" and reply-all needing
+    // two-factor confirmation — both true everyday annoyances recast
+    // as software changes, straight face throughout. Ties the vending
+    // machine at 25/25 and wins the tie on fewer bytes (105 vs 133).
+    text: "Fixed bug where Monday spawned every seven days; reply-all now requires two-factor confirmation.",
+    scores: [5, 5, 5, 5, 5],
+    note: "Hark's pick: genuine changelog voice (Fixed bug + a new requirement); two specific surprises, neither broad nor borrowed; Monday dread and reply-all spam both recast as software changes; straight face; every word spent on the turn.",
+  },
+  {
     text: "Fixed: the hotel shower now holds one temperature between scalding and freezing. Known issue: it holds it only while you are not under it.",
     scores: [5, 4, 4, 5, 4],
     note: "True and specific, but the twist is a mild escalation rather than a sharp idea.",
